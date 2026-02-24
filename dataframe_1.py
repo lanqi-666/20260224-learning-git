@@ -24,3 +24,6 @@ print(a)
 
 b = 1
 print(b)
+
+
+print(1)
