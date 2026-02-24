@@ -11,4 +11,5 @@ print(a.dt.month)
 b = pd.DataFrame({'dates': ["2024-02-04", "2024-03-15", "2024-07-20"]})
 b['dates'] = pd.to_datetime(b["dates"])
 print(1)
+print(123)
 
